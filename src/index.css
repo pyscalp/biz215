@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom styles for active NavLink */
+.active-nav-link {
+  @apply text-celana-accent font-semibold;
+}
+
+/* Basic styling for body */
+body {
+  @apply font-sans text-celana-text bg-celana-light;
+}
+
+/* Scroll behavior for smooth transitions */
+html {
+  scroll-behavior: smooth;
+}

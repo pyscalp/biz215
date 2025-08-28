@@ -1,0 +1,6 @@
+// public/images/service-icon-1.svg
+<svg width="100%" height="100%" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="100" height="100" fill="#27AE60"/>
+<path d="M50 20L70 40L50 80L30 40L50 20Z" fill="#ECF0F1"/>
+<text x="50%" y="80%" font-family="Arial" font-size="12" fill="#ECF0F1" text-anchor="middle" dominant-baseline="middle">Kualitas</text>
+</svg>
